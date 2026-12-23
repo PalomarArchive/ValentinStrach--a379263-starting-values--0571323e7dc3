@@ -1,0 +1,6 @@
+'A379263.blocked_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A379263.odd_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A379263.eight_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A379263.even_odd_odd_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A379263.nine_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A379263.length_bounded_of_all_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

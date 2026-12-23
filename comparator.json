@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "A379263.blocked_iff",
+    "A379263.odd_starts",
+    "A379263.eight_attained",
+    "A379263.even_odd_odd_start",
+    "A379263.nine_attained",
+    "A379263.length_bounded_of_all_finite"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

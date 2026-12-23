@@ -1,0 +1,105 @@
+version: "v0.4"
+project:
+  name: "OEIS A379263 from arbitrary starting values: short starts and a boundedness theorem"
+  description: >-
+    In OEIS A379263 each new term is the least unused positive integer coprime to a(n-3) and not coprime
+    to a(n-2)a(n-1). We study other starting values. No term can follow exactly when every prime factor of
+    the last two terms divides the term to avoid. Three odd starting values give at most 8 terms, attained by
+    3, 15, 21. A first value that is even, neither 2 nor twice a prime, followed by two odd values gives at
+    most 9 terms, attained by 12, 7, 9. If every start gives a finite sequence, then the lengths are bounded for
+    each fixed pair of second and third values.
+  authors: ["Valentin Strach"]
+  responsible_maintainers: ["Valentin Strach"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B83", "11A05"]
+
+sources:
+  - title: "The coprimality rule of OEIS A379263 from arbitrary starting values"
+    type: original-proof
+    relationship: other
+    location: "note/note.md in this repository"
+    note: >-
+      Lemma 1 and Theorems 2, 3 and 4 of the note are formalised here. To our knowledge they are first presented
+      in this project; they are elementary and priority is not claimed. We found no earlier study of other
+      starting values.
+  - title: "OEIS A379263"
+    id: "https://oeis.org/A379263"
+    authors: ["D. J. Sycamore"]
+    type: web discussion
+    relationship: background
+    note: "Definition of the rule, for the start 1, 2, 3."
+    author_endorsement: not-contacted
+
+related_formalizations:
+  - id: "https://lefttosolve.com/p/oeis-a379263"
+    relationship: independent
+    note: >-
+      CydeWeys, with a Gemini model: Lean proof that the sequence started at 1, 2, 3 stops after 72,888
+      terms. That result is not ours, is not used here, and the present code shares no source with it.
+
+status:
+  scope: >-
+    The stopping criterion, the two families of short starts with their extremal examples, and the conditional
+    boundedness theorem. Not formalised: the length for the start 1, 2, 3, and the computations of the
+    note (starts up to 30, the families x, 2, 3 and 3, 2, 3r). Whether an infinite start exists is open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent found the statements, wrote the informal proofs, the programs, the Lean statements and
+        proofs, and the documentation.
+      prompting_notes: >-
+        The maintainer asked the question, directed the work and decided what to publish.
+  notes: >-
+    No result of the computations is used in the proofs.
+
+fidelity:
+  divergences: >-
+    A sequence is a function on the natural numbers whose first three values are the start. "Step a n for all
+    n < k" means at least k + 3 terms, and its negation at most k + 2: values of the function beyond the length
+    carry no meaning. Theorems odd_starts and even_odd_odd_start do not assume that the starting values are
+    distinct, so they are slightly more general than the note.
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    No human review, and no review of the formal statements by a separate AI system. Only the model that wrote
+    the proofs has reread them.
+
+alignment:
+  namespace: A379263
+  statements:
+    - source: "Note, Lemma 1"
+      lean: A379263.blocked_iff
+      module: Solution
+      status: proved
+    - source: "Note, Theorem 2, upper bound"
+      lean: A379263.odd_starts
+      module: Solution
+      status: proved
+    - source: "Note, Theorem 2, attained"
+      lean: A379263.eight_attained
+      module: Solution
+      status: proved
+    - source: "Note, Theorem 3, upper bound"
+      lean: A379263.even_odd_odd_start
+      module: Solution
+      status: proved
+    - source: "Note, Theorem 3, attained"
+      lean: A379263.nine_attained
+      module: Solution
+      status: proved
+    - source: "Note, Theorem 4"
+      lean: A379263.length_bounded_of_all_finite
+      module: Solution
+      status: proved

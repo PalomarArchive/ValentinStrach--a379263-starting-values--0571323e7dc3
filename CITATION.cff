@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "OEIS A379263 from arbitrary starting values: short starts and a boundedness theorem"
+type: software
+authors:
+  - family-names: Strach
+    given-names: Valentin
+    affiliation: Progresser en maths
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/ValentinStrach/a379263-starting-values"
+url: "https://progresser-en-maths.com/suite-a379263-qui-s-arrete/"
+abstract: >-
+  Lean 4 proofs on the coprimality rule of OEIS A379263 from other starting values than 1, 2, 3: a stopping
+  criterion, two families of starts that stop after at most 8 and 9 terms, and the boundedness of lengths for
+  fixed second and third values if every start stops. Programs and data for the exhaustive computations.
+  Produced with Claude (Anthropic) under the author's direction. Not peer reviewed.
