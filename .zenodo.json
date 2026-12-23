@@ -1,0 +1,41 @@
+{
+  "title": "A coprimality sequence that stops: OEIS A379263 from other starting values",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-23",
+  "language": "eng",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Strach, Valentin",
+      "affiliation": "Progresser en maths"
+    }
+  ],
+  "description": "<p>In OEIS A379263 each new term is the least unused positive integer coprime to a(n&minus;3) and not coprime to a(n&minus;2)a(n&minus;1). That the sequence started at 1, 2, 3 stops after 72,888 terms is not our result: it was proved in Lean by CydeWeys with a Gemini model (Left to Solve, November 2026). We study other starting values. Proved in Lean 4 with Mathlib, using only the standard axioms: a stopping criterion; three odd values give at most 8 terms, attained; a first value that is even, neither 2 nor twice a prime, followed by two odd values gives at most 9 terms, attained; if every start gives a finite sequence, the lengths are bounded for each fixed pair of second and third values. Computed, not formalised: every start x, 2, 3 stops, after at most 231,636,561 terms (x = 47423); every start 3, 2, 3r with r prime stops, after at most 122,713,771 terms; all 24,360 starts of distinct integers up to 30 stop. Whether an infinite start exists is open, to our knowledge.</p><p>Contributions: Valentin Strach asked the question, directed the work and decided what to publish. Claude Opus 5.6 (Anthropic) wrote the proofs, the Lean code, the programs and the texts. Not peer reviewed; no human review and no separate AI review of the Lean statements.</p>",
+  "keywords": [
+    "greedy sequence",
+    "coprimality",
+    "OEIS A379263",
+    "twin primes",
+    "Lean 4",
+    "computer-assisted proof"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oeis.org/A379263",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://lefttosolve.com/p/oeis-a379263",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://progresser-en-maths.com/suite-a379263-qui-s-arrete/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
