@@ -59,7 +59,7 @@ Is there an infinite start? Is the length unbounded over all starts?
 
 ## 6. Limits
 
-The computations are not formalised. The programs were written by the same AI model; only the starts 1, 2, 3, 13, 22, 27, 68439, 2, 3 and 47423, 2, 3 were run with two of them. Theorem 4 gives no bound on lengths by itself. The conjecture rests on a heuristic.
+The computations are not formalised. The programs were written by the same AI model; only the starts 1, 2, 3, 13, 22, 27, 68439, 2, 3, 47423, 2, 3 and 3, 2, 49017 were run with two of them. Theorem 4 gives no bound on lengths by itself. The conjecture rests on a heuristic.
 
 ## 7. Files
 
